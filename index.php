@@ -164,7 +164,7 @@ if (isset($_POST['login'])) {
 
     <div class="login-box">
         <h2>G U D A N G</h2>
-        <p class="subtitle">Sistem Manajemen Inventaris Terpadu</p>
+        <p class="subtitle">Sistem Manajemen Inventaris </p>
         
         <?php if(isset($error)) : ?>
             <div class="alert-error">Akun tidak ditemukan atau password salah!</div>

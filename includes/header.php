@@ -40,7 +40,7 @@
                 <p style="margin: 0; font-size: 0.85rem; font-weight: 600; color: #f1f5f9;">
                     <?= $_SESSION['nama']; ?>
                 </p>
-                <small style="font-size: 0.7rem; color: #64748b;">Administrator</small>
+                <small style="font-size: 0.7rem; color: #64748b;">Pegawai</small>
             </div>
             
             <!-- Avatar dengan Lingkaran Animasi -->
